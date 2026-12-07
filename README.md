@@ -2,7 +2,7 @@
 
 Aplikasi web berbasis **PHP Native** dan **PostgreSQL** untuk mengelola data reservasi, pelanggan, dan tenaga kerja (staff serta manajer) di **JNJ Garden Resto & Cafe**.
 
-Proyek ini disusun untuk memenuhi tugas **Mata Kuliah Basis Data — Fase 4** (Paralel 4, Kelompok 7, IPB University 2026).
+Proyek ini disusun untuk memenuhi tugas **Mata Kuliah Basis Data — Fase 4** (Paralel 4, Kelompok 7).
 
 ## Anggota Kelompok 7
 - **Althaaf Bintang Evandhika** — `M0403251027`
